@@ -15,14 +15,14 @@
     "start": "node dist/daemon.js"
   },
   "dependencies": {
-    "@jackyzha0/quartz": "github:jackyzha0/quartz#b3f999d60dded1997f651f7dd0fda29f3a4f6200"
+    "@jackyzha0/quartz": "github:jackyzha0/quartz#edecfb5ddd7f67e038022070fe32463ff61444d9"
   },
   "overrides": {
     "sharp": "0.35.6"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   }
 }
